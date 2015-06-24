@@ -3,7 +3,7 @@ An initial user survey was conducted amongst Symplicity employees.  This survey 
 ==Survey Questions==
 
 ==Survey Results==
-{| class="wikitable sortable" border="1"
+{| border="1" cellpadding="2" cellspacing="0"
 |-
 ! Name
 ! In the past 5 years, have you been prescribed medications or taken Over The Counter medications?
@@ -90,4 +90,4 @@ An initial user survey was conducted amongst Symplicity employees.  This survey 
 | both
 | Yes
 | 1
-|-
+|-}
