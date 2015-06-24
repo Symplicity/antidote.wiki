@@ -8,26 +8,32 @@ All prototypes are created in Axure, including main pages and interactions in th
 
 ====V1.0====
 
-Content include:
+Content includes:
 
-home page
-medication detail page(overview, reviews, alternatives)
-sign up
-personal medication tracking and management.
+*home page
+*medication detail page(overview, reviews, alternatives)
+*sign up
+*personal medication tracking and management.
+
 Created based on:
-user interview insights
-Link to it: http://qshen.web.dev.symplicity.com/fda/v1/
-V2.0
+*user interview insights
+
+Link to it: 
+http://qshen.web.dev.symplicity.com/fda/v1/
+
+====V2.0====
 
 Changes include:
-home page: collect users' age, gender, insurance company upfront in order to provide customized search results.
-medication detail page
-overview: put the most important information including effectiveness, side effects and insurance accessible at first glance. Add tips section. Add the action to review this medication. Once user stayed certain time on this page, show review form to ask their experience.
-reviews: put all individual reviews sort by how useful it's considered by other users. Allow users to thump up or thumb down for each review. Also ask user to put their reviews of this medication including effectiveness, side effects, if covered by their insurance, their insurance plan and comments.
-alternatives: for each alternative of this medication, provide side effects, effectiveness chart and percentage of insurance covered.
+*home page: collect users' age, gender, insurance company upfront in order to provide customized search results.
+*medication detail page
+*overview: put the most important information including effectiveness, side effects and insurance accessible at first glance. Add tips section. Add the action to review this medication. Once user stayed certain time on this page, show review form to ask their experience.
+*reviews: put all individual reviews sort by how useful it's considered by other users. Allow users to thump up or thumb down for each review. Also ask user to put their reviews of this medication including effectiveness, side effects, if covered by their insurance, their insurance plan and comments.
+*alternatives: for each alternative of this medication, provide side effects, effectiveness chart and percentage of insurance covered.
 deleted sign up/sign in and personal medication tracking due to privacy and security concerns.
+
 Created based on:
-group discussion about scope and target user cases.
+*group discussion about scope and target user cases.
+
 Link to it: http://qshen.web.dev.symplicity.com/fda/v2/
 V3.0
 
