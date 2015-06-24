@@ -74,4 +74,4 @@ An initial user survey was conducted amongst Symplicity employees.  This survey 
 | both
 | Yes
 | 1
-|-}
+|}
