@@ -1,4 +1,4 @@
-An initial user survey was conducted amongst Symplicity employees.  This survey was administered via Survey Monkey.  
+An initial user survey was conducted amongst Symplicity employees to recruit interviewees to conduct one-on-one user interviews.  The target interviewees must include: people that have taken medications within 5 years. Should include: both male and female, both multiple medications and single medication, both short-term and long-term. This survey was administered via Survey Monkey.
 
 ==Survey Questions==
 #In the past 5 years, have you been prescribed medications or taken Over The Counter medications?
