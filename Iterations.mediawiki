@@ -8,22 +8,19 @@ All prototypes are created in Axure, including main pages and interactions in th
 
 ====V1.0====
 
-Content includes:
-
+'''Content includes:'''
 *home page
 *medication detail page(overview, reviews, alternatives)
 *sign up
 *personal medication tracking and management.
 
-Created based on:
-*user interview insights
+; Created based on : user interview insights
 
-Link to it: 
-http://qshen.web.dev.symplicity.com/fda/v1/
+; Link to it : http://qshen.web.dev.symplicity.com/fda/v1/
 
 ====V2.0====
 
-Changes include:
+'''Changes include:'''
 *home page: collect users' age, gender, insurance company upfront in order to provide customized search results.
 *medication detail page
 *overview: put the most important information including effectiveness, side effects and insurance accessible at first glance. Add tips section. Add the action to review this medication. Once user stayed certain time on this page, show review form to ask their experience.
