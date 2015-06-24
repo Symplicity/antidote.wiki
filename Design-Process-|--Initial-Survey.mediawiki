@@ -7,6 +7,7 @@ An initial user survey was conducted amongst Symplicity employees.  This survey 
 {|
 ! Name
 ! In the past 5 years, have you been prescribed medications or taken Over The Counter medications?
+! Missing question
 ! Was the prescription short-term or long-term?
 ! Did you read medication labels or research a medication that you are taking?
 ! Selected?
