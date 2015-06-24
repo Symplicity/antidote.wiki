@@ -1,4 +1,4 @@
-An initial user survey was conducted amongst Symplicity employees.  This survey as administered via Survey Monkey.  
+An initial user survey was conducted amongst Symplicity employees.  This survey was administered via Survey Monkey.  
 
 ==Survey Questions==
 #In the past 5 years, have you been prescribed medications or taken Over The Counter medications?
