@@ -1,74 +1,78 @@
 An initial user survey was conducted amongst Symplicity employees.  This survey as administered via Survey Monkey.  
 
 ==Survey Questions==
+#In the past 5 years, have you been prescribed medications or taken Over The Counter medications?
+#Are you taking multiple medications at the same time ?
+#Was the prescription short-term or long-term?
+#Did you read medication labels or research a medication that you are taking?
 
 ==Survey Results==
 
 {|
-! Name
-! In the past 5 years, have you been prescribed medications or taken Over The Counter medications?
-! Missing question
-! Was the prescription short-term or long-term?
-! Did you read medication labels or research a medication that you are taking?
-! Selected?
+! Respondent
+! Q1
+! Q2
+! Q3
+! Q4
+! Respondent Selected?
 |-
-| Benya Piyathamsoontorn
+| A
 | Yes
 | No
 | Short-term (less than 1 month)
 | Yes
 | 1
 |-
-| Freddy
+| B
 | Yes
 | No
 | Short-term (less than 1 month)
 | Yes
 | 1
 |-
-| David Pham
+| C
 | Yes
 | Yes
 | Short-term (less than 1 month)
 | Yes
 | 1
 |-
-| Victoria Chapa
+| D
 | Yes
 | No
 | Long-term (more than 1 month)
 | Yes
 | 1
 |-
-| Austin Moffa
+| E
 | Yes
 | Yes
 | Long-term (more than 1 month)
 | Yes
 | 1
 |-
-| Emma Wiltshire
+| F
 | Yes
 | Yes
 | both
 | Yes
 | 1
 |-
-| Walter Whalen
+| G
 | Yes
 | Yes
 | Long-term (more than 1 month)
 | Yes
 | 1
 |-
-| Carlin Watkins
+| H
 | Yes
 | Yes
 | both
 | Yes
 | 1
 |-
-| Megan Gilmore
+| I
 | Yes
 | Yes
 | both
