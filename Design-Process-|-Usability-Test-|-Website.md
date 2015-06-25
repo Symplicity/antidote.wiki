@@ -10,3 +10,23 @@ To test these functions, research questions may include:
 * Can user easily find what they need?
 * Can user understand their possible actions? Will they take actions? 
 
+#### PARTICIPANTS CHARACTERISTICS
+
+The main participants should have the following characteristics:
+* Should have taken medications within 5 years
+* Include both male and female users
+
+#### METHODOLOGY 
+
+Location: Design room 
+Session time: 20 -35 mins
+People: 1 Moderator; Another Designer – Observer/note taker; 1 user. 
+Structure:
+* Intro (~5min) – Briefly introduce the project, give user a scenario that they are going to search for a medication.
+* Pre-test questions (5min) - Ask user some past medication research experiences and warm up for think aloud. 
+* Session (20min) – Let user conduct tasks and ask user questions accordingly.
+* Post-test questions (5min) - Ask user's experience and feeling about the website.
+
+#### PRE-TEST QUESTIONS
+
+
