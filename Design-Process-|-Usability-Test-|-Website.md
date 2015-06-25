@@ -38,12 +38,12 @@ Structure:
 **Task1**  
 Imagine you feel uncomfortable in your stomach due to indigestion issues. You went to CVS and asked pharmacists there. They suggest you to use Maalox. So you want to know more about this medication. Please find information of this medication that useful to you in this app. Please let me know what you are looking for and what you are thinking.  
 **Pay attention to**  
--Smoothness of searching medication.
--Does the overview page provide enough information that user needs? Anything missing?
--What information is user looking for?
--Will user set age/gender filters based on his/her own situation? 
--	If yes, when sign up alert pops out, what’s his/her reaction? Will he/she sign up? Why not?
--	If not, why? Didn’t see filters or thinks unnecessary?
--When review form pops out, will user fill out the review form?
--	If no, will user come back after taking the medication?
+-Smoothness of searching medication.  
+-Does the overview page provide enough information that user needs? Anything missing?  
+-What information is user looking for?  
+-Will user set age/gender filters based on his/her own situation?   
+-	If yes, when sign up alert pops out, what’s his/her reaction? Will he/she sign up? Why not?  
+-	If not, why? Didn’t see filters or thinks unnecessary?  
+-When review form pops out, will user fill out the review form?  
+-	If no, will user come back after taking the medication?  
 
