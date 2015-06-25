@@ -51,4 +51,3 @@ Structure:
 * What is user looking for?
 * Can user find enough information they need? Anything missing?
 * Is effectiveness and insurance coverage percentage enough for them to compare medications?
-
