@@ -43,7 +43,7 @@ Imagine you feel uncomfortable in your stomach due to indigestion issues. You we
 - What information is user looking for?  
 - Will user set age/gender filters based on his/her own situation?   
 	- If yes, when sign up alert pops out, what’s his/her reaction? Will he/she sign up? Why not?  
-        - If not, why? Didn’t see filters or thinks unnecessary?  
-- When review form pops out, will user fill out the review form?  
-        - If no, will user come back after taking the medication?  
+	- If not, why? Didn’t see filters or thinks unnecessary?  
+- When review form pops out, will user fill out the review form?   
+	- If no, will user come back after taking the medication?  
 
