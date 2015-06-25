@@ -29,26 +29,26 @@ Structure:
 
 #### OBSERVATION LIST
 1. Home page  
-- Can user easily find how to search for a medication?  
-- Does user think too much information they need to put in before search?  
-- Does user remember insurance company or insurance plan during search? Will user quit searching if not?  
-- Will user scroll down the page to find out more before they search?  
+* Can user easily find how to search for a medication?  
+* Does user think too much information they need to put in before search?  
+* Does user remember insurance company or insurance plan during search? Will user quit searching if not?  
+* Will user scroll down the page to find out more before they search?  
 
 2. Medication overview  
-- What is user looking for?  
-- Can user find enough information they need? Anything missing?  
-- Does user understand the actions they can take within the page? Will they click on review the medication to start review? Will user click on effectiveness/side effects/insurance section to see more details?  
-- Will user review the medication if we pop out after user stays a certain time?  
+* What is user looking for?  
+* Can user find enough information they need? Anything missing?  
+* Does user understand the actions they can take within the page? Will they click on review the medication to start review? Will user click on effectiveness/side effects/insurance section to see more details?  
+* Will user review the medication if we pop out after user stays a certain time?  
 
 3. Medication reviews
-- What is user looking for?
-- Can user find enough information they need? Anything missing?
-- Does user like the thumb up/thumb down feature for each review? 
-- Has user noticed the results of reviews are based on the gender/age information they put when they search? Is that clear?
-- Does user want to filter on reviews?
+* What is user looking for?
+* Can user find enough information they need? Anything missing?
+* Does user like the thumb up/thumb down feature for each review? 
+* Has user noticed the results of reviews are based on the gender/age information they put when they search? Is that clear?
+* Does user want to filter on reviews?
 
 4. Medication alternatives
-- What is user looking for?
-- Can user find enough information they need? Anything missing?
-- Is effectiveness and insurance coverage percentage enough for them to compare medications?
+* What is user looking for?
+* Can user find enough information they need? Anything missing?
+* Is effectiveness and insurance coverage percentage enough for them to compare medications?
 
