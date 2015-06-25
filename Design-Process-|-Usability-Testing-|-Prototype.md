@@ -29,10 +29,10 @@ Structure:
 
 #### OBSERVATION LIST
 1. Home page  
-   * Can user easily find how to search for a medication?  
-   * Does user think too much information they need to put in before search?  
-   * Does user remember insurance company or insurance plan during search? Will user quit searching if not?  
-   * Will user scroll down the page to find out more before they search?  
+  * Can user easily find how to search for a medication?  
+  * Does user think too much information they need to put in before search?  
+  * Does user remember insurance company or insurance plan during search? Will user quit searching if not?  
+  * Will user scroll down the page to find out more before they search?  
 
 2. Medication overview  
 * What is user looking for?  
