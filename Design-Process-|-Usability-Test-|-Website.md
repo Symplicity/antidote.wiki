@@ -48,3 +48,38 @@ Imagine you feel uncomfortable in your stomach due to indigestion issues. You we
 - When review form pops out, will user fill out the review form?   
 	- If no, will user come back after taking the medication?  
 
+**Task2**  
+Imagine you are taking Atarax to reduce your mild anxiety. You have taken it for a while but you always feel drowsy after you take it. So now you want to check if that’s normal among people taking the same medication. Please find useful information in this system.  
+
+**Pay attention to**
+- Can users find reviews quickly? How will user search for that information?    
+- Will user use age/gender filters?   
+- Will user review this medication under reviews?     
+	- If yes, how does the user feel about the review form? Is it collecting too much information?    
+	- If not, why? 
+ 
+**Task3**  
+Imagine you are using Benadryl for your allergies in spring, but it makes you feel sleepy. So you want to check what other medications can serve the same functionality as Benadryl and will probably change to another medication. Now please find that information in the site. 
+
+**Pay attention to**
+- How will user search for alternatives of Benadryl?    
+- Can user find alternatives information easily?   
+- Is there enough information for them to decide to switch medication?  
+
+**Task4**  
+After you Frequently use this site, you think this is pretty useful and you want to create an account for future use. Please go ahead and create an account. Please let me know when you finish.
+* What did you expect to see after you sign up?
+* Will you sign up in real life? Why not? 
+
+**Pay attention to**
+- Can user sign up smoothly?  
+- Does user think collecting gender and age is too private?  
+ 
+#### POST-TEST QUESTIONS
+1. Tell me your overall experience. How do you feel about the app? Give me overall rating (1-7).
+2. Can you briefly summarize what features does this app provide?
+3. Did you find enough information about a medication before you take it? What is missing?
+4. What was the most frustrating thing when you were using the app?
+5. What was the most valuable feature of the app for you?
+6. What other features do you want to use but do not exist in the app?
+7. If this product is available online, would you like to use it?
