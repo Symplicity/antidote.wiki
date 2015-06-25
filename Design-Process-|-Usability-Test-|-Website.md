@@ -37,6 +37,7 @@ Structure:
 #### TASKS LIST
 **Task1**  
 Imagine you feel uncomfortable in your stomach due to indigestion issues. You went to CVS and asked pharmacists there. They suggest you to use Maalox. So you want to know more about this medication. Please find information of this medication that useful to you in this app. Please let me know what you are looking for and what you are thinking.  
+
 **Pay attention to**  
 - Smoothness of searching medication.  
 - Does the overview page provide enough information that user needs? Anything missing?  
