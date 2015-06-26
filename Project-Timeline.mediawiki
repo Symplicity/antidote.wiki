@@ -8,7 +8,7 @@ History,  according to the Antidote team
 *The office internet goes out
 
 ==6/23/2015==
-*The office internet goes out again
+*The office internet goes out '''/again/'''
 *Despite this, VS becomes the code king
 
 ==6/24/2015==
