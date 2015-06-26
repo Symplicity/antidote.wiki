@@ -3,6 +3,9 @@ History,  according to the Antidote team
 '''6/18/2015'''
 *IA dives into API data and soon needs a floatie
 
+'''6/20/2015'''
+*Weekend standup
+
 '''6/22/2015'''
 *CS finishes mocks and, ever agile, starts coding 
 *The office internet goes out
