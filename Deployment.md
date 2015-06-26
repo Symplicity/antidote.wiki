@@ -70,7 +70,10 @@ environment:
   - MODE=http
   - 'TIMEOUT=connect 5000,client 50000,server 500000'
   - 'OPTION=redispatch,httplog,dontlognull,forwardfor'
+  - 'SSL_BIND_CIPHERS=AES128+EECDH:AES128+EDH'
+  - 'SSL_BIND_OPTIONS=no-sslv3 no-tls-tickets force-tlsv12'
 ```
+
 These are standard HA Proxy settings. That you can read about in haproxy's documentation. Dont Change the BACKEND_PORT or the FRONTEND_PORT, when you set the SSL_CERT the haproxy configuration script will automatically make it so that http gets redirected to https.
 
 #### Database 
