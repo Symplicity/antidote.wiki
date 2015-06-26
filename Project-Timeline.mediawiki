@@ -4,7 +4,7 @@ History,  according to the Antidote team
 *IA dives into API data and soon needs a floatie
 
 '''6/20/2015'''
-*Weekend standup
+*1st weekend standup
 
 '''6/21/2015'''
 *The office AC dies, making weekend coding all that more enjoyable
