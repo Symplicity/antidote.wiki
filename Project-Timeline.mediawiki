@@ -11,7 +11,7 @@ History,  according to the Antidote team
 *The office internet goes out again
 *Despite this, VS becomes the code king
 
-==6/24/2015
+==6/24/2015==
 *The deadline change is announced
 *C takes a nap
 *F sees sunlight
