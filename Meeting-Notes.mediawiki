@@ -1,21 +1,17 @@
 ==6/19/2015==
 
 ===3 pm Testing results review===
-Charles-content
-mocks-placeholder
-docker is in process
-chris-mocks
-
-charles-content done by Monday
-Chris'mocks-ongoing-give shawn a structure to go off of for tomorrow so Shawn & Chelsea to start on 
-Qingru-prototype & start mobile prototype tomorrow; get it done before monday
-Shawn will probably start based on prototypes
-
-Services to fetch data
-Routes and controllers
-We can do directives and controllers-they need endpoints
-backend web stuff
-start on user stories-
+*CH will do content, which will be done by Monday
+*mocks-placeholder
+*docker is in process
+*CS is working on mocks, but this will be ongoing so he will give SS a structure to go off of for tomorrow so SS & CT can start on front end development
+*QS-prototype & start mobile prototype tomorrow; she will get it done before Monday
+*SS will start front end coding based on prototypes
+*Services to fetch data
+*Routes and controllers
+*We can do directives and controllers-they need endpoints
+*Backend web stuff
+*start on user stories
 
 ===11 am Prototype review===
 *Confirm/explain change in scope that occurred as a result of conversation later on 6/18
