@@ -15,7 +15,7 @@ We used the following technologies that are all open source:
 - [GIT](http://git-scm.com)
 - [rabbitmq](http://rabbitmq.com)
 - [memcached](http://memcached.com)
-
+- [arbeider](https://github.com/moos3/arbeider)
 ### Containers
 We used the following containers to get Antidote by Symplicity running. We built a pair of custom containers to just make certain things easier to deploy. Those docker containers are:
 
@@ -55,7 +55,7 @@ environment:
   - RABBITMQ_NAME= # Set this to the name which you want webhook for codeship to notify nodes 
   - RABBITMQ_NODE= # Set this to the name of the rabbitmq server.
   - RABBITMQ_PORT=5672 # default port for rabbitmq, change this if not using default.
-  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook url for (arbeider)[https://github.com/moos3/arbeider]
+  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook url for [arbeider](https://github.com/moos3/arbeider)
   - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the rabbitmq messages.
 ## Mailgun Settings for sending emails
   - MAILGUN_DOMAIN=  # Set this to your Mailgun Domain
@@ -155,7 +155,7 @@ web:
   - RABBITMQ_NAME= # Set this to the name which you want webhook for codeship to notify nodes 
   - RABBITMQ_NODE= # Set this to the name of the rabbitmq server.
   - RABBITMQ_PORT=5672 # default port for rabbitmq, change this if not using default.
-  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook url for (arbeider)[https://github.com/moos3/arbeider]
+  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook url for [arbeider](https://github.com/moos3/arbeider)
   - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the rabbitmq messages.
 ## Mailgun Settings for sending emails
   - MAILGUN_DOMAIN=  # Set this to your Mailgun Domain
@@ -184,7 +184,7 @@ worker:
   - RABBITMQ_NAME= # Set this to the name which you want webhook for codeship to notify nodes 
   - RABBITMQ_NODE= # Set this to the name of the rabbitmq server.
   - RABBITMQ_PORT=5672 # default port for rabbitmq, change this if not using default.
-  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook url for (arbeider)[https://github.com/moos3/arbeider]
+  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook url for [arbeider](https://github.com/moos3/arbeider)
   - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the rabbitmq messages.
 ## Mailgun Settings for sending emails
   - MAILGUN_DOMAIN=  # Set this to your Mailgun Domain
