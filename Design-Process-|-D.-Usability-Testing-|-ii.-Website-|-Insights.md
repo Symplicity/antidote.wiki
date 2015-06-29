@@ -17,9 +17,10 @@ Here are all the insights that gained from 5 usability tests. Our next steps wil
 - 3 users took a long time looking for add review button. Should make it bigger and eye catching. 
 - 2 users didn't see the review form on the right at all. 1 user thinks those are filters. Should provide animation or visual treatment to make it more prominent, probably add a title says add review.
 - 3 users want to filter on gender and age and side effects of the reviews.
+- 4 users want to click on side effect to see how many people have experienced the same side effect. Used it like a filters.
 - Thumb up and thumb down could be smaller since it draw too much attention.
 - After users submit review, the success message is at the very top, users cannot see it.
-- 4 users want to click on side effect to see how many people have experienced the same side effect. Used it like a filters.
+
 
 ### Medication details | Alternatives
 - 1 User wants to list all side effects of a drug instead of top side effects.
