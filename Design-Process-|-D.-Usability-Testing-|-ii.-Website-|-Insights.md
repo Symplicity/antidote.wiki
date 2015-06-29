@@ -24,7 +24,6 @@ Here are all the insights that gained from 5 usability tests. Our next steps wil
 - 1 User wants to list all side effects of a drug instead of top side effects.
 - All users want to see the alternatives sort by effectiveness instead of insurance. It's better to allow change sort by.
 - 4 users want to click on the medication name to see detailed information of that medication.
-- numbers on insurance chart looks weird. One of it shows 50.0000000001.
 
 ### Sign up
 - 1 user thinks choose gender and choose age are too close to each other in the sign up form.
