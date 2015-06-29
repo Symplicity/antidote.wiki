@@ -54,110 +54,79 @@
 *Using github issues to report bugs? Yes
 
 ==Tech team, 10:30 am==
-Identifying bottle necks and hard deadlines
-we don't have a lot of bottlenecks
-Help with documentation-plain text file
-Need to document
-What fields we are putting out from aPI
-Front end devs design around this
-Iva give sample around fda stuff we get
-Write up ndc number
-System to verify that it works
-Get on github and edit it
-
-
-Iva-samples of data
-Vik-working on backend API so front end guys can go at it; consuming fda api
-Svemir-automation add api testing bit and some real tests; not that much code in to test right now; moose-setting up docker container; figure out how to build/host
-Dags-facilitating; AWS or Heroku-reading up
-
-Solutions outstanding? There will be more added-might add one more thing to infrastructure; proper caching.  Add that layer not hard; focus on meat of it first
-
-Other things we could be working on
-
-setting up dredd thing to test blueprint api
-load testing-missing in general; mentioned in playbook
-never properly did
-
-deadline on the playbook review
-
-Need to document more stuff
--what needs to be tested?
-
-feature stories on pivotal-bugs/issues should be publicly; features
-bugs in github
-
-How will we arrange submission?  What does cohen need to submit -
-anyone not working should be testing
-Sam-find out legal issues/ramifications ex: zip code personally identifiable
-hipaa compliance
-
-wednesday cut off-
-task for cohen to show me how to do ebuy
-cohen out thursday & friday
-show rough thing monday-drug page, finalized prototype; 
-angular fake data
-three screens
-
+*Identifying bottle necks and hard deadlines: we don't have a lot of bottlenecks
+*Help with documentation-plain text file
+**What fields we are putting out from aPI
+*Front end devs design around sample file that Iva will generate from fda stuff we get
+*Write up ndc number
+*System to verify that it works
+*Get on github and edit it
+*Iva-samples of data
+*Vik-working on backend API so front end guys can go at it; consuming fda api
+*Svemir-automation add api testing bit and some real tests; not that much code in to test right now; moose-setting up docker container; figure out how to build/host
+*Dags-facilitating; AWS or Heroku-reading up
+*Solutions outstanding? 
+**There will be more added-might add one more thing to infrastructure; proper caching.  
+**Add that layer not hard; focus on meat of it first
+*Other things we could be working on
+**setting up dredd thing to test blueprint api
+**load testing-missing in general; mentioned in playbook
+*Request for support forum: 
+**feature stories on pivotal-bugs/issues should be publicly available
+**bugs in github
+*Anyone not working should be testing
+**Determine issues/ramifications ex: zip code personally identifiable & hipaa compliance
 
 =6/18/2015=
+*Reviewing chosen sketch
+**Winning sketch: #2
+*What would it take to pull this off?  Are there amendments?
+**Obtaining insurance info: crowd source info for insurance
+**percent covered by insurance
+**too many different insurers/plans
+**% of people covered
+**zoc doc contains simplified insurance plan list so we could refer to this
+**fda data for matches of symptoms
+*Drug info to display:
+**Perscription or OTC
+**Overview
+**Uses
+**Reviews-effectiveness-user generated
+**side effects from API
+**Interactivity
+**Success rate
+**there is info about what it is used to treat
+**add three aspects to area that currently has reviews-effectiveness, side effects, insurance covered
+*Discussion about lack of clarity on how stats are represented: Is this showing commonness of them
+*List of what info is needed: 
+**IA will review API and consult with QS regarding how these should be formatted
+**Side effect data will be investigated (Dave says in this is in Adverse Events/reactions list)
+**Is there a summary? yes
+**Used for-not sure if we have this
+**Whether prescription or OTC
+**Alternatives-other drugs in same class
+**what does side effect look like?
+**overall summary with click for more details
+**suggested usage-what is there?
+**Interactivity info; what does this look like-not just other meds-can be foods, etc.
+**Reviews section; need to add karma to vote up/down
+**Demographic info
+***sign up to manage account-email, password
+***issues with collecting user data b/c it needs to be encryption is an issue
+***can we do username, zip and password and no email, age, gender, insurance co
+***get demographic information when you write a review
+***timeline for medication
+***List view of all of drugs-show notifications new notice for drug-fda warnings, recalls, effectiveness has changed more than 10%
+**take out the reminder piece & history of medication use; get away from ongoing health management
+**do we do logins?
+**give them a reward-we will customize their data to them if they put in age, etc.
+*Next steps/schedule:
+**prototypes amended by 11 am
+**IA looks at data now and gives it to QS
+**Write out task for prototype for interview
+**Testing Script-CS
+**During lunch-prototype testing 11-12 testing, 4 people
+**11-2 interviews/reviews
+**2:00 review results in group
+**Have something working by Monday and give it to users
 
-Reviewing chosen sketch
-Winning sketch: Qingru
-
-What would it take to pull this off?  Are there amendments?
-
-Obtaining insurance info: crowd source info for insurance
-percent covered by insurance
-too many different insurers/plans
-% of people covered
-zoc doc contains simplified insurance plan list so we could refer to this
-
-fda data for matches of symptoms
-
-Drug info to display:
--Perscription or OTC
--Overview
--Uses
--Reviews-effectiveness-user generated
--side effects from API
--Interactivity
--Success rate
--there is info about what it is used to treat
--add three aspects to area that currently has reviews-effectiveness, side effects, insurance covered
--Discussion about lack of clarity on how stats are represented: Is this showing commonness of them
--List of what info is needed: Iva will review API and consult with Qingru regarding how these should be formatted
--Side effect data will be investigated (Dave says in this is in Adverse Events/reactions list)
--Is there a summary? yes
--Used for-not sure if we have this
--Whether prescription or OTC
--Alternatives-other drugs in same class
--what does side effect look like?
--overall summary with click for more details
--suggested usage-what is there?
-qshen.web.dev.symplicity.com/fda
--Interactivity info; what does this look like-not just other meds-can be foods, etc.
--Reviews section; need to add karma to vote up/down
--Demographic info
--sign up to manage account-email, password
--issues with collecting user data b/c it needs to be encryption is an issue
--take out the reminder piece
--can we do username, zip and password and no email, age, gender, insurance co
--get demographic information when you write a review
--timeline for medication
--history of medication use
--List view of all of drugs-show notifications new notice for drug-fda warnings, recalls, effectiveness has changed more than 10%
--get away from ongoing health management
--do we do logins?
--give them a reward-we will customize their data to them if they put in age, etc.
-
-Next steps/schedule:
--prototypes amended by 11 am
--Iva looks at data now and gives it to Qingru
--Write out task for prototype for interview
--Testing Script-Chris
--During lunch-prototype testing 11-12 testing, 4 people
--11-2 interviews/reviews
--2:00 review results in group
--Have something working by Monday and give it to users
--give them badges for highly covered for generics
