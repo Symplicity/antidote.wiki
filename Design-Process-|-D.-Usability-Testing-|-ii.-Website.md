@@ -45,8 +45,7 @@ Imagine you feel uncomfortable in your stomach due to indigestion issues. You we
 - Will user set age/gender filters based on his/her own situation?   
 	- If yes, when sign up alert pops out, what’s his/her reaction? Will he/she sign up? Why not?  
 	- If not, why? Didn’t see filters or thinks unnecessary?  
-- When review form pops out, will user fill out the review form?   
-	- If no, will user come back after taking the medication?  
+ 
 
 **Task2**  
 Imagine you are taking Atarax to reduce your mild anxiety. You have taken it for a while but you always feel drowsy after you take it. So now you want to check if that’s normal among people taking the same medication. Please find useful information in this system.  
@@ -67,6 +66,14 @@ Imagine you are using Benadryl for your allergies in spring, but it makes you fe
 - Is there enough information for them to decide to switch medication?  
 
 **Task4**  
+After you take Maalox, you feel it's very useful to relieve your stomachache. So you come back to the website and add a review to it for other people's reference.
+
+**Pay attention to**
+- Can user find add review smoothly?  
+- Will user add reviews in real life?
+- Is the review form collecting too much information? 
+
+**Task5**  
 After you Frequently use this site, you think this is pretty useful and you want to create an account for future use. Please go ahead and create an account. Please let me know when you finish.
 * What did you expect to see after you sign up?
 * Will you sign up in real life? Why not? 
