@@ -1,6 +1,6 @@
-==6/19/2015==
+=6/19/2015=
 
-===3 pm Testing results review===
+==3 pm Testing results review==
 *CH will do content, which will be done by Monday
 *mocks-placeholder
 *docker is in process
@@ -13,7 +13,7 @@
 *Backend web stuff
 *start on user stories
 
-===11 am Prototype review===
+==11 am Prototype review==
 *Confirm/explain change in scope that occurred as a result of conversation later on 6/18
 **we cut out personal history and reminders
 *Figure out age/identifying info
@@ -53,7 +53,7 @@
 *every time we do new feature-pull request
 *Using github issues to report bugs? Yes
 
-===Tech team, 10:30 am===
+==Tech team, 10:30 am==
 Identifying bottle necks and hard deadlines
 we don't have a lot of bottlenecks
 Help with documentation-plain text file
