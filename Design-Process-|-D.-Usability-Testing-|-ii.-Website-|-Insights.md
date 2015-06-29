@@ -1,6 +1,6 @@
-Here are all the insights that gained from 6 usability tests. Our next steps will be based on these insights.
+Here are all the insights that gained from 5 usability tests. Our next steps will be based on these insights.
 ### Homepage  
-- User wants to add more padding in the search box (1 out of 6)   
+- User wants to add more padding in the search box (1 out of 5)   
 
 ### Medication Details | Overview
 - 1 user thinks the drug description is too small and should have a summary label to it.
