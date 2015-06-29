@@ -3,6 +3,7 @@ Here are all the insights that gained from 5 usability tests. Our next steps wil
 - User wants to add more padding in the search box (1 out of 5)   
 
 ### Medication Details | Overview
+- 1 user doesn't know what does OTC mean.
 - 1 user thinks the drug description is too small and should have a summary label to it.
 - Users don't know there is more information under those three cards so they don't scroll down the page. We should make the cards smaller so they know more information is underneath.   
 - All users haven't noticed recall information at all. Should have some indicator next to the medication name, and make the recall section more prominent, probably move up to the top.  
