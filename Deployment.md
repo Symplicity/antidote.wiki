@@ -16,6 +16,9 @@ We used the following technologies that are all open source:
 - [rabbitmq](http://rabbitmq.com)
 - [memcached](http://memcached.com)
 - [arbeider](https://github.com/moos3/arbeider)
+- [ElasticSearch](http://elasticsearch.com)
+- [logstash](http://logstash.net)
+- [kibana](https://www.elastic.co/products/kibana)
 
 ### Containers
 We used the following containers to get Antidote by Symplicity running. We built a pair of custom containers to just make certain things easier to deploy. Those docker containers are:
@@ -27,6 +30,10 @@ Community contributed containers that we took from docker hub and used with out 
 
 - mariadb/mariadb (MariaDB -- Opensource MySQL)
 - tutum/haproxy (Haproxy Load Balancer with autoconfiguration with out a lot of work)
+-
+-
+-
+-
 
 
 ### Configuration Management
@@ -65,11 +72,11 @@ environment:
   - MAILGUN_USERNAME= # Set this to your Mailgun username
 ```
 
-We recommend using mailgun by rackspace as your mail server. They can scale based on load with out issues, and removed a complex piece from the infrastructure. We can easily replace Mailgun with a SMTP service if needed. 
+We recommend using mailgun by rackspace as your mail server. As they can scale based on load with out issues, and remove a complexity of running mail servers from the infrastructure. We can easily replace Mailgun with a SMTP service if needed. 
 
 #### Load Balancer
 
-For the loadbalancers you will need to Get a SSL certificate per our recommendation. You can run it on http port 80 with out ssl, but we highly advise againist it. For that you will need to set the following environmental variables:
+For the load balancers you will need to Get a SSL certificate per our recommendation. You can run it on http port 80 with out ssl, but we highly advise against it. For that you will need to set the following environmental variables:
 
 ```
 - 'SSL_CERT=<cert here>'
@@ -129,7 +136,7 @@ lb:
     - 'OPTION=redispatch,httplog,dontlognull,forwardfor'
     - 'SSL_BIND_CIPHERS=ECDH+AESGCM:DH+AESGCM:ECDH+AES256:DH+AES256:ECDH+AES128:DH+AES:ECDH+3DES:DH+3DES:RSA+AESGCM:RSA+AES:RSA+3DES:!aNULL:!MD5:!DSS'
     - 'SSL_BIND_OPTIONS=no-sslv3 no-tls-tickets'
-    - 'SSL_CERT=-'
+    - 'SSL_CERT=<pasteyourcerthere>'
   links:
     - web
   ports:
@@ -193,6 +200,8 @@ worker:
   - MAILGUN_SECRET=   # Set this to your Mailgun Secret Key
   - MAILGUN_USERNAME= # Set this to your Mailgun username
   - TEST_SITE=yes
+  - 'PUSH_GATEWAY_URL='  # Set this to your prometheus pushgateway url. This is needed for the cron jobs
+
   links:
     - db
     - rabbitmq
