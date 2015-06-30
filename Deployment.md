@@ -19,6 +19,7 @@ We used the following technologies that are all open source:
 - [ElasticSearch](http://elasticsearch.com)
 - [logstash](http://logstash.net)
 - [kibana](https://www.elastic.co/products/kibana)
+- [prometheus](http://prometheus.io/)
 
 ### Containers
 We used the following containers to get Antidote by Symplicity running. We built a pair of custom containers to just make certain things easier to deploy. Those docker containers are:
