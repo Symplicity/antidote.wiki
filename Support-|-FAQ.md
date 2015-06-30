@@ -1,10 +1,10 @@
 ### Using Antidote
 
-1. What is Antidote?   
+- What is Antidote?   
 
-Antidote provides medication information for general public. The information includes drug type, description, side effects, effectiveness, if it's covered by insurance, etc. The data is from both Open FDA database and users' reviews within the system. The aim of this website is to provide better medication research experience for the general public. 
+  Antidote provides medication information for general public. The information includes drug type, description, side effects, effectiveness, if it's covered by insurance, etc. The data is from both Open FDA database and users' reviews within the system. The aim of this website is to provide better medication research experience for the general public. 
 
-2. What data is from FDA and what is user generated?
+- What data is from FDA and what is user generated?
 
 The medication description, manufacturer, used for,  side effects and recalls are from FDA database. Effectiveness, if it's covered by insurance and reviews are from user generated data.
 
