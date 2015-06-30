@@ -36,7 +36,7 @@ Structure:
 
 #### TASKS LIST
 **Task1**  
-Imagine you feel uncomfortable in your stomach due to indigestion issues. You went to CVS and asked pharmacists there. They suggest you to use Maalox. So you want to know more about this medication. Please find information of this medication that useful to you in this app. Please let me know what you are looking for and what you are thinking.  
+Imagine you feel uncomfortable in your stomach due to indigestion issues. You went to CVS and asked pharmacists there. They suggest you to use Alias. So you want to know more about this medication. Please find information of this medication that useful to you in this app. Please let me know what you are looking for and what you are thinking.  
 
 **Pay attention to**
 - Smoothness of searching medication.  
@@ -48,7 +48,7 @@ Imagine you feel uncomfortable in your stomach due to indigestion issues. You we
  
 
 **Task2**  
-Imagine you are taking Atarax to reduce your mild anxiety. You have taken it for a while but you always feel drowsy after you take it. So now you want to check if that’s normal among people taking the same medication. Please find useful information in this system.  
+Imagine you are taking Quia to reduce your mild anxiety. You have taken it for a while but you always feel drowsy after you take it. So now you want to check if that’s normal among people taking the same medication. Please find useful information in this system.  
 
 **Pay attention to**
 - Can users find reviews quickly? How will user search for that information?    
@@ -58,7 +58,7 @@ Imagine you are taking Atarax to reduce your mild anxiety. You have taken it for
 	- If not, why? 
  
 **Task3**  
-Imagine you are using Benadryl for your allergies in spring, but it makes you feel sleepy. So you want to check what other medications can serve the same functionality as Benadryl and will probably change to another medication. Now please find that information in the site. 
+Imagine you are using Voluptatem for your allergies in spring, but it makes you feel sleepy. So you want to check what other medications can serve the same functionality as Voluptatem and will probably change to another medication. Now please find that information in the site. 
 
 **Pay attention to**
 - How will user search for alternatives of Benadryl?    
@@ -66,7 +66,7 @@ Imagine you are using Benadryl for your allergies in spring, but it makes you fe
 - Is there enough information for them to decide to switch medication?  
 
 **Task4**  
-After you take Maalox, you feel it's very useful to relieve your stomachache. So you come back to the website and add a review to it for other people's reference.
+After you take Alias, you feel it's very useful to relieve your stomachache. So you come back to the website and add a review to it for other people's reference.
 
 **Pay attention to**
 - Can user find add review smoothly?  
