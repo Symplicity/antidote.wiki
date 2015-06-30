@@ -30,11 +30,12 @@ We used the following containers to get Antidote by Symplicity running. We built
 Community contributed containers that we took from docker hub and used with out modification:
 
 - mariadb/mariadb (MariaDB -- Opensource MySQL)
-- tutum/haproxy (Haproxy Load Balancer with autoconfiguration with out a lot of work)
--
--
--
--
+- tutum/haproxy (Haproxy Load Balancer with auto configuration with out a lot of work)
+- logstash:latest
+- gliderlabs/logspout:latest
+- vfarcic/kibana:latest
+- memcached:latest
+- rabbitmq:latest
 
 
 ### Configuration Management
