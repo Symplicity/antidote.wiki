@@ -21,15 +21,15 @@ We used the following technologies that are all open source:
 - [Prometheus](http://prometheus.io/)
 
 ### Containers
-We used the following containers to get Antidote by Symplicity running. We built a pair of custom containers to make certain things easier to deploy. Those docker containers are:
+We used the following containers to get Antidote by Symplicity running. We built a pair of custom containers to make certain things easier to deploy. Those Docker containers are:
 
 - symplicity/webserver (NGINX + PHP-FPM)
 - symplicity/worker (Runs Cron Jobs and Executes PHP code)
 
-Community-contributed containers that we took from Docker Hub and used with out modification:
+Community-contributed containers that we took from Docker Hub and used without modification:
 
 - mariadb/mariadb (MariaDB -- Opensource MySQL)
-- tutum/haproxy (Haproxy Load Balancer with autoconfiguration with out a lot of work)
+- tutum/haproxy (Haproxy Load Balancer with autoconfiguration without a lot of work)
 - logstash:latest  (Log Indexing)
 - gliderlabs/logspout:latest (Log forwarder)
 - vfarcic/kibana:latest (Log Search WebUI)
@@ -58,14 +58,14 @@ environment:
   - MEMCACHED_HOST= # Set this to the Memcache server name
   - MEMCACHED_PORT=11211 # Set to default port, change this if you're not running memcached on the standard port.
 ## Git Repo Settings
-  - GITREPO_URL= # Set this your fork of Antidote by Symplicity or Use the Main Symplicity one
-  - GITREPO_BRANCH= # Set this to the git branch with the production build. Must contain a dist.zip file with vendor and dist in it
+  - GITREPO_URL= # Set this your fork of Antidote by Symplicity or use the Main Symplicity one
+  - GITREPO_BRANCH= # Set this to the Git branch with the production build. Must contain a dist.zip file with vendor and dist in it
 ## Rabbit MQ Settings for the Worker scripts
   - RABBITMQ_NAME= # Set this to the name which you want webhook for codeship to notify nodes 
-  - RABBITMQ_NODE= # Set this to the name of the rabbitmq server.
-  - RABBITMQ_PORT=5672 # default port for rabbitmq, change this if not using default.
-  - WEBHOOK_API_KEY= # Set a 256 bit key for the webhook url for [arbeider](https://github.com/moos3/arbeider)
-  - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the rabbitmq messages.
+  - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
+  - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
+  - WEBHOOK_API_KEY= # Set a 256 bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
+  - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the RabbitMQ messages.
 ## Mailgun Settings for sending emails
   - MAILGUN_DOMAIN=  # Set this to your Mailgun Domain
   - MAILGUN_PASSWORD=   # Set this to your Password for Mailgun
@@ -77,7 +77,7 @@ We recommend using Mailgun by Rackspace as your mail server. They can scale base
 
 #### Load Balancer
 
-For the load balancers you will need to obtain a SSL certificate per our recommendation. You can run it on http port 80 with out ssl, but we highly advise against it. For that you will need to set the following environmental variables:
+For the load balancers you will need to obtain a SSL certificate per our recommendation. You can run it on http port 80 without SSL, but we highly advise against it. For that you will need to set the following environmental variables:
 
 ```
 - 'SSL_CERT=<cert here>'
@@ -132,7 +132,7 @@ web:
   ports:
     - '80:80'
   environment:
-- ANTIDOTE_API_KEY=  # Set a 256 bit string, this is for the encryption of the api 
+- ANTIDOTE_API_KEY=  # Set a 256 bit string, this is for the encryption of the API 
   - ANTIDOTE_DB_HOST=db   # point to db host
   - ANTIDOTE_DB_NAME=antidote  # Set to your Database Name
   - ANTIDOTE_DB_PASS=antidoteSecret  # Set to your database users password
@@ -149,10 +149,10 @@ web:
   - GITREPO_BRANCH= # Set this to the git branch with the production build. Must contain a dist.zip file with vendor and dist in it
 ## Rabbit MQ Settings for the Worker scripts
   - RABBITMQ_NAME= # Set this to the name which you want webhook for codeship to notify nodes 
-  - RABBITMQ_NODE= # Set this to the name of the rabbitmq server.
-  - RABBITMQ_PORT=5672 # default port for rabbitmq, change this if not using default.
-  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook url for [arbeider](https://github.com/moos3/arbeider)
-  - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the rabbitmq messages.
+  - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
+  - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
+  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
+  - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the RabbitMQ messages.
 ## Mailgun Settings for sending emails
   - MAILGUN_DOMAIN=  # Set this to your Mailgun Domain
   - MAILGUN_PASSWORD=   # Set this to your Password for Mailgun
@@ -165,7 +165,7 @@ web:
 worker:
   image: 'symplicity/worker:latest'
   environment:
-- ANTIDOTE_API_KEY=  # Set a 256 bit string, this is for the encryption of the api 
+- ANTIDOTE_API_KEY=  # Set a 256 bit string, this is for the encryption of the API 
   - ANTIDOTE_DB_HOST=db   # point to db host
   - ANTIDOTE_DB_NAME=antidote  # Set to your Database Name
   - ANTIDOTE_DB_PASS=antidoteSecret  # Set to your database users password
@@ -182,10 +182,10 @@ worker:
   - GITREPO_BRANCH= # Set this to the git branch with the production build. Must contain a dist.zip file with vendor and dist in it
 ## Rabbit MQ Settings for the Worker scripts
   - RABBITMQ_NAME= # Set this to the name which you want webhook for codeship to notify nodes 
-  - RABBITMQ_NODE= # Set this to the name of the rabbitmq server.
-  - RABBITMQ_PORT=5672 # default port for rabbitmq, change this if not using default.
-  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook url for [arbeider](https://github.com/moos3/arbeider)
-  - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the rabbitmq messages.
+  - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
+  - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
+  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
+  - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the RabbitMQ messages.
 ## Mailgun Settings for sending emails
   - MAILGUN_DOMAIN=  # Set this to your Mailgun Domain
   - MAILGUN_PASSWORD=   # Set this to your Password for Mailgun
@@ -197,12 +197,12 @@ worker:
     - rabbitmq
 ```
 
-After the docker-compose.yml is written, you will need to `docker-comose up`. This will start up a mariadb, rabbitmq, web server and worker vm.
+After the docker-compose.yml is written, you will need to `docker-comose up`. This will start up a MariaDB, RabbitMQ, web server and worker VM.
 
-Once they all come up you should be able to connect to your docker IP or boot2docker IP.
+Once they all come up you should be able to connect to your Docker IP or boot2docker IP.
 
 #### Production
-If you want to deploy this in a production environment it is appropriate to setup some nodes with docker-machine and docker-swarm. You would then use docker-compose to deploy using the docker-swarm. Alternatively, you can use Tutum as your orchestration service and use the tutum.yml file to deploy this on Amazon AWS, Digital Ocean, Microsoft Azure and Softlayer by IBM. You should use at least 3 nodes and if you have spare hardware you can also bring your own nodes to tutum. We have tried both AWS and Digital Ocean with Tutum. You can have nodes in more than one provider to give your site HA on the IaaS level.
+If you want to deploy this in a production environment it is appropriate to setup some nodes with docker-machine and docker-swarm. You would then use docker-compose to deploy using the docker-swarm. Alternatively, you can use Tutum as your orchestration service and use the tutum.yml file to deploy this on Amazon AWS, Digital Ocean, Microsoft Azure and Softlayer by IBM. You should use at least 3 nodes and if you have spare hardware you can also bring your own nodes to Tutum. We have tried both AWS and Digital Ocean with Tutum. You can have nodes in more than one provider to give your site HA on the IaaS level.
 
 ###### Recommendations for Production
-It is recommended to put the db container on a node with at least 4 gigabytes of RAM and 2 CPUs. Putting a load balancer in front of the web nodes that terminates SSL is also recommended. The web servers don't require a large amount of memory so 512 GB or 1 GB should be enough. A final recommendation is to stand up a memcached server for the site to use. 
+It is recommended to put the db container on a node with at least 4 GB of RAM and 2 CPUs. Putting a load balancer in front of the web nodes that terminates SSL is also recommended. The web servers don't require a large amount of memory so 512 GB or 1 GB should be enough. A final recommendation is to stand up a Memcached server for the site to use. 
