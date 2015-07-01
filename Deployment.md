@@ -132,32 +132,32 @@ web:
   ports:
     - '80:80'
   environment:
-- ANTIDOTE_API_KEY=  # Set a 256 bit string, this is for the encryption of the API 
-  - ANTIDOTE_DB_HOST=db   # point to db host
-  - ANTIDOTE_DB_NAME=antidote  # Set to your Database Name
-  - ANTIDOTE_DB_PASS=antidoteSecret  # Set to your database users password
-  - ANTIDOTE_DB_PORT=3306  # Set to the port your going to use for MySQL
-  - ANTIDOTE_DB_USER=antidote  # Set to your database user
-  - ANTIDOTE_ROLE= # Set this to either web or worker, depending on the Image
-  - FDA_TOKEN=  # Set this to your openFDA API key
+    - ANTIDOTE_API_KEY=  # Set a 256 bit string, this is for the encryption of the API 
+    - ANTIDOTE_DB_HOST=db   # point to db host
+    - ANTIDOTE_DB_NAME=antidote  # Set to your Database Name
+    - ANTIDOTE_DB_PASS=antidoteSecret  # Set to your database users password
+    - ANTIDOTE_DB_PORT=3306  # Set to the port your going to use for MySQL
+    - ANTIDOTE_DB_USER=antidote  # Set to your database user
+    - ANTIDOTE_ROLE= # Set this to either web or worker, depending on the Image
+    - FDA_TOKEN=  # Set this to your openFDA API key
 ## Caching Settings
-  - ANTIDOTE_CACHE_DRIVER= # Set this to memcached if you want to use memcache. Otherwise don't declare it.
-  - MEMCACHED_HOST= # Set this to the Memcache server name
-  - MEMCACHED_PORT=11211 # Set to default port, change this if your not running memcached on the standard port.
+    - ANTIDOTE_CACHE_DRIVER= # Set this to memcached if you want to use memcache. Otherwise don't declare it.
+    - MEMCACHED_HOST= # Set this to the Memcache server name
+    - MEMCACHED_PORT=11211 # Set to default port, change this if your not running memcached on the standard port.
 ## Git Repo Settings
-  - GITREPO_URL= # Set this your fork of Antidote by Symplicity or use the Main Symplicity one
-  - GITREPO_BRANCH= # Set this to the Git branch with the production build. Must contain a dist.zip file with vendor and dist in it
+    - GITREPO_URL= # Set this your fork of Antidote by Symplicity or use the Main Symplicity one
+    - GITREPO_BRANCH= # Set this to the Git branch with the production build. Must contain a dist.zip file with vendor and dist in it
 ## Rabbit MQ Settings for the Worker scripts
-  - RABBITMQ_NAME= # Set this to the name which you want webhook for Codeship to notify nodes 
-  - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
-  - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
-  - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
-  - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the RabbitMQ messages.
+    - RABBITMQ_NAME= # Set this to the name which you want webhook for Codeship to notify nodes 
+    - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
+    - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
+    - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
+    - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the RabbitMQ messages.
 ## Mailgun Settings for sending emails
-  - MAILGUN_DOMAIN=  # Set this to your Mailgun Domain
-  - MAILGUN_PASSWORD=   # Set this to your Password for Mailgun
-  - MAILGUN_SECRET=   # Set this to your Mailgun Secret Key
-  - MAILGUN_USERNAME= # Set this to your Mailgun username
+    - MAILGUN_DOMAIN=  # Set this to your Mailgun Domain
+    - MAILGUN_PASSWORD=   # Set this to your Password for Mailgun
+    - MAILGUN_SECRET=   # Set this to your Mailgun Secret Key
+    - MAILGUN_USERNAME= # Set this to your Mailgun username
 
   links:
     - db
