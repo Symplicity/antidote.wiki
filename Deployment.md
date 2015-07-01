@@ -7,7 +7,7 @@ We used the following technologies that are all open source:
 
 - [Docker](http://www.docker.com)
 - [MariaDB](http://www.mariadb.com)
-- [HaProxy](http://www.haproxy.org)
+- [HAProxy](http://www.haproxy.org)
 - [NGINX](http://www.nginx.org)
 - [PHP](http://www.php.com)
 - [Ubuntu](http://ubuntu.com)
