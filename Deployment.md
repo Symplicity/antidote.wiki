@@ -8,22 +8,22 @@ We used the following technologies that are all open source:
 - [Docker](http://www.docker.com)
 - [MariaDB](http://www.mariadb.com)
 - [HaProxy](http://www.haproxy.org)
-- [Nginx](http://www.nginx.org)
+- [NGINX](http://www.nginx.org)
 - [PHP](http://www.php.com)
 - [Ubuntu](http://ubuntu.com)
-- [GIT](http://git-scm.com)
-- [rabbitmq](http://rabbitmq.com)
-- [memcached](http://memcached.com)
+- [Git](http://git-scm.com)
+- [RabbitMQ](http://rabbitmq.com)
+- [Memcached](http://memcached.org)
 - [arbeider](https://github.com/moos3/arbeider)
 - [ElasticSearch](http://elasticsearch.com)
-- [logstash](http://logstash.net)
-- [kibana](https://www.elastic.co/products/kibana)
-- [prometheus](http://prometheus.io/)
+- [Logstash](http://logstash.net)
+- [Kibana](https://www.elastic.co/products/kibana)
+- [Prometheus](http://prometheus.io/)
 
 ### Containers
 We used the following containers to get Antidote by Symplicity running. We built a pair of custom containers to make certain things easier to deploy. Those docker containers are:
 
-- symplicity/webserver (Nginx + PHP-FPM)
+- symplicity/webserver (NGINX + PHP-FPM)
 - symplicity/worker (Runs Cron Jobs and Executes PHP code)
 
 Community-contributed containers that we took from Docker Hub and used with out modification:
@@ -202,7 +202,7 @@ After the docker-compose.yml is written, you will need to `docker-comose up`. Th
 Once they all come up you should be able to connect to your docker IP or boot2docker IP.
 
 #### Production
-If you want to deploy this in a production environment it is appropriate to setup some nodes with docker-machine and docker-swarm. You would then use docker-compose to deploy using the docker-swarm. Alternatively, you can use Tutum as your orchestration service and use the tutum.yml file to deploy this on Amazon AWS, Digital Ocean, Microsoft Azure and Softlayer by IBM. You should use at least 3 nodes and if you have spare hardware you can also bring your own nodes to tutum. We have tried both AWS and Digital Ocean with tutum. You can have nodes in more than one provider to give your site HA on the IaaS level.
+If you want to deploy this in a production environment it is appropriate to setup some nodes with docker-machine and docker-swarm. You would then use docker-compose to deploy using the docker-swarm. Alternatively, you can use Tutum as your orchestration service and use the tutum.yml file to deploy this on Amazon AWS, Digital Ocean, Microsoft Azure and Softlayer by IBM. You should use at least 3 nodes and if you have spare hardware you can also bring your own nodes to tutum. We have tried both AWS and Digital Ocean with Tutum. You can have nodes in more than one provider to give your site HA on the IaaS level.
 
 ###### Recommendations for Production
 It is recommended to put the db container on a node with at least 4 gigabytes of RAM and 2 CPUs. Putting a load balancer in front of the web nodes that terminates SSL is also recommended. The web servers don't require a large amount of memory so 512 GB or 1 GB should be enough. A final recommendation is to stand up a memcached server for the site to use. 
