@@ -54,14 +54,14 @@ environment:
   - ANTIDOTE_ROLE= # Set this to either web or worker, depending on the Image
   - FDA_TOKEN=  # Set this to your openFDA API key
 ## Caching Settings
-  - ANTIDOTE_CACHE_DRIVER= # Set this to memcached if you want to use Memcache. Otherwise don't declare it.
+  - ANTIDOTE_CACHE_DRIVER= # Set this to Memcached if you want to use Memcache. Otherwise don't declare it.
   - MEMCACHED_HOST= # Set this to the Memcache server name
-  - MEMCACHED_PORT=11211 # Set to default port, change this if you're not running memcached on the standard port.
+  - MEMCACHED_PORT=11211 # Set to default port, change this if you're not running Memcached on the standard port.
 ## Git Repo Settings
   - GITREPO_URL= # Set this your fork of Antidote by Symplicity or use the Main Symplicity one
   - GITREPO_BRANCH= # Set this to the Git branch with the production build. Must contain a dist.zip file with vendor and dist in it
 ## Rabbit MQ Settings for the Worker scripts
-  - RABBITMQ_NAME= # Set this to the name which you want webhook for codeship to notify nodes 
+  - RABBITMQ_NAME= # Set this to the name which you want webhook for Codeship to notify nodes 
   - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
   - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
   - WEBHOOK_API_KEY= # Set a 256 bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
@@ -116,7 +116,7 @@ environment:
 
 ### Local Deployment
 After you've got everything above working, you will next configure things locally for testing.  You will need to make the following docker-compose.yml setup locally. To use this locally you will need either boot2docker (Mac and Windows Users) or Docker installed on your Linux machine.
-You will see in this version of the local docker-compose, a load balancer and and SSL were not utilized on the web server. The bare minimum containers that are needed for the application to work in a local environment are utilized. See "Production Deployment" for details on what is needed to run this in production.
+You will see in this version of the local docker-compose, a load balancer and SSL were not utilized on the web server. The bare minimum containers that are needed for the application to work in a local environment are utilized. See "Production Deployment" for details on what is needed to run this in production.
 
 ```
 db:
@@ -136,19 +136,19 @@ web:
   - ANTIDOTE_DB_HOST=db   # point to db host
   - ANTIDOTE_DB_NAME=antidote  # Set to your Database Name
   - ANTIDOTE_DB_PASS=antidoteSecret  # Set to your database users password
-  - ANTIDOTE_DB_PORT=3306  # Set to the port your going to use for mysql
+  - ANTIDOTE_DB_PORT=3306  # Set to the port your going to use for MySQL
   - ANTIDOTE_DB_USER=antidote  # Set to your database user
-  - ANTIDOTE_ROLE= # Set this to either web or worker. Depending on the Image
-  - FDA_TOKEN=  # Set this to your OPEN FDA API KEY
+  - ANTIDOTE_ROLE= # Set this to either web or worker, depending on the Image
+  - FDA_TOKEN=  # Set this to your openFDA API key
 ## Caching Settings
   - ANTIDOTE_CACHE_DRIVER= # Set this to memcached if you want to use memcache. Otherwise don't declare it.
   - MEMCACHED_HOST= # Set this to the Memcache server name
   - MEMCACHED_PORT=11211 # Set to default port, change this if your not running memcached on the standard port.
 ## Git Repo Settings
-  - GITREPO_URL= # Set this your fork of Antidote by Symplicity or Use the Main Symplicity One
-  - GITREPO_BRANCH= # Set this to the git branch with the production build. Must contain a dist.zip file with vendor and dist in it
+  - GITREPO_URL= # Set this your fork of Antidote by Symplicity or use the Main Symplicity one
+  - GITREPO_BRANCH= # Set this to the Git branch with the production build. Must contain a dist.zip file with vendor and dist in it
 ## Rabbit MQ Settings for the Worker scripts
-  - RABBITMQ_NAME= # Set this to the name which you want webhook for codeship to notify nodes 
+  - RABBITMQ_NAME= # Set this to the name which you want webhook for Codeship to notify nodes 
   - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
   - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
   - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
@@ -169,19 +169,19 @@ worker:
   - ANTIDOTE_DB_HOST=db   # point to db host
   - ANTIDOTE_DB_NAME=antidote  # Set to your Database Name
   - ANTIDOTE_DB_PASS=antidoteSecret  # Set to your database users password
-  - ANTIDOTE_DB_PORT=3306  # Set to the port your going to use for mysql
+  - ANTIDOTE_DB_PORT=3306  # Set to the port your going to use for MySQL
   - ANTIDOTE_DB_USER=antidote  # Set to your database user
-  - ANTIDOTE_ROLE= # Set this to either web or worker. Depending on the Image
-  - FDA_TOKEN=  # Set this to your OPEN FDA API KEY
+  - ANTIDOTE_ROLE= # Set this to either web or worker, depending on the Image
+  - FDA_TOKEN=  # Set this to your openFDA API key
 ## Caching Settings
-  - ANTIDOTE_CACHE_DRIVER= # Set this to memcached if you want to use memcache. Otherwise don't declare it.
+  - ANTIDOTE_CACHE_DRIVER= # Set this to Memcached if you want to use memcache. Otherwise don't declare it.
   - MEMCACHED_HOST= # Set this to the Memcache server name
-  - MEMCACHED_PORT=11211 # Set to default port, change this if your not running memcached on the standard port.
+  - MEMCACHED_PORT=11211 # Set to default port, change this if your not running Memcached on the standard port.
 ## Git Repo Settings
-  - GITREPO_URL= # Set this your fork of Antidote by Symplicity or Use the Main Symplicity One
-  - GITREPO_BRANCH= # Set this to the git branch with the production build. Must contain a dist.zip file with vendor and dist in it
+  - GITREPO_URL= # Set this your fork of Antidote by Symplicity or use the Main Symplicity one
+  - GITREPO_BRANCH= # Set this to the Git branch with the production build. Must contain a dist.zip file with vendor and dist in it
 ## Rabbit MQ Settings for the Worker scripts
-  - RABBITMQ_NAME= # Set this to the name which you want webhook for codeship to notify nodes 
+  - RABBITMQ_NAME= # Set this to the name which you want webhook for Codeship to notify nodes 
   - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
   - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
   - WEBHOOK_API_KEY= # Set a 256 Bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
