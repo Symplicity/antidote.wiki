@@ -111,3 +111,9 @@ http://qshen.web.dev.symplicity.com/fda/v6/
 ===Mobile prototype===
 *Mobile prototype is created based on web prototype and revised accordingly. The main purpose of mobile prototype is to provide responsive reference.
 *The link to it: http://qshen.web.dev.symplicity.com/fda_mobile/
+
+===Mock Iterations===
+While development began immediately based on prototypes, various iterations of mocks were created to complement and confirm development trajectory as well as achieve design cohesiveness.  A document that discusses the iterations our mocks went through is linked here.
+
+===Roadmap===
+Our minimum viable product (MVP) consisted of the completed user stories documented in Pivotal Tracker.  These user stories were paired with feature tasks to track the development details associated with features and provide a checklist to verify completion of requirements.  All features that did not meet the MVP were placed in the Pivotal Tracker icebox for incorporation into a product roadmap.  The Pivotal Tracker roadmap and full history are available here for anyone who wishes to enhance Antidote moving forward.
