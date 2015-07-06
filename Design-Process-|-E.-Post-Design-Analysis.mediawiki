@@ -13,22 +13,10 @@ After implementation, we used Google HEART framework to evaluate our website and
 | Engagement
 | Provide users customized data and reviews from the community.
 | 1. Users create accounts; 2. Users add reviews of medications.
-| Short-term (less than 1 month)
+| 1. Rate of users creating accounts; 2. Rate of users adding reviews.
 |-
-| U3
-| Yes
-| No
-| Short-term (less than 1 month)
-|-
-| U4
-| Yes
-| Yes
-| both
-|-
-| U5
-| Yes
-| Yes
-| Long-term (more than 1 month)
-
-
+| Task Success
+| Allow users search medications, create account and add reviews successfully.
+| 1. Users can successfully search for a medication; 2. Users can create an account successfully.3. Users can add a review successfully.
+| 1. Numbers of accounts created; 2. Numbers of reviews added; 3. Numbers of search clicks before users find the correct medication.
 |}
