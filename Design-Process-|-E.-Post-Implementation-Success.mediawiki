@@ -12,8 +12,7 @@ After implementation, we used Google HEART framework to evaluate our website and
 |-
 | Engagement
 | Provide users customized data and reviews from the community.
-| - Users create accounts   
-  - Users add reviews of medications.
+| 1. Users create accounts; 2. Users add reviews of medications.
 | Short-term (less than 1 month)
 |-
 | U3
