@@ -1,5 +1,7 @@
 History,  according to the Antidote team
 ![Perfect vacation](https://github.com/Symplicity/antidote/blob/master/docs/images/swim.png)
+![perfect vacation description](https://github.com/Symplicity/antidote/commit/73d62b53fcf30ec101d2dcb5f0ee6f499e96b994)
+
 '''6/18/2015'''
 *IA dives into API data and soon needs a floatie
 
