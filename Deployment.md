@@ -1,9 +1,8 @@
 ### Deployment
-To deploy this project you will need Docker, docker-machine, docker-compose and docker-swarm. You can also use a service like [tutum.co](http://tutum.co) for your Orchestration as a Service.
-Your not required to use an OaaS. You can completely deploy this locally on a single box or even with docker-swarm using docker-compose.
+To deploy this project you will need Docker, docker-machine, docker-compose and docker-swarm. You can also use a service like [tutum.co](http://tutum.co) for orchestration, but that is not required. Antidote can be deployed locally on a single box, or with docker-swarm using docker-compose.
 
 ### Technologies Used
-We used the following technologies that are all open source:
+We used the following open source technologies:
 
 - [Docker](http://www.docker.com)
 - [MariaDB](http://www.mariadb.com)
@@ -21,12 +20,12 @@ We used the following technologies that are all open source:
 - [Prometheus](http://prometheus.io/)
 
 ### Containers
-We used the following containers to get Antidote by Symplicity running. We built a pair of custom containers to make certain things easier to deploy. Those Docker containers are:
+We built a pair of custom containers to make certain things easier to deploy:
 
 - symplicity/webserver (NGINX + PHP-FPM)
 - symplicity/worker (Runs Cron Jobs and Executes PHP code)
 
-Community-contributed containers that we took from Docker Hub and used without modification:
+We also used these community-contributed containers from Docker Hub without modification:
 
 - mariadb/mariadb (MariaDB -- Opensource MySQL)
 - tutum/haproxy (Haproxy Load Balancer with autoconfiguration without a lot of work)
@@ -38,7 +37,7 @@ Community-contributed containers that we took from Docker Hub and used without m
 
 
 ### Configuration Management
-All configuration is handled by Docker files and Docker Environmental Variables. We build custom web server images and have include those files so that user can make any changes and build them use their own custom images.
+All configuration is handled by Docker files and Docker environmental variables. Dockerfiles for our custom web server images are included in the repository so that users can make additional changes as needed.
 
 #### Web Servers and Worker
 Web servers and worker are going to expect the following environmental variables to be set in order to start:
@@ -57,15 +56,6 @@ environment:
   - ANTIDOTE_CACHE_DRIVER= # Set this to Memcached if you want to use Memcache. Otherwise don't declare it.
   - MEMCACHED_HOST= # Set this to the Memcache server name
   - MEMCACHED_PORT=11211 # Set to default port, change this if you're not running Memcached on the standard port.
-## Git Repo Settings
-  - GITREPO_URL= # Set this your fork of Antidote by Symplicity or use the Main Symplicity one
-  - GITREPO_BRANCH= # Set this to the Git branch with the production build. Must contain a dist.zip file with vendor and dist in it
-## Rabbit MQ Settings for the Worker scripts
-  - RABBITMQ_NAME= # Set this to the name which you want webhook for Codeship to notify nodes 
-  - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
-  - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
-  - WEBHOOK_API_KEY= # Set a 256 bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
-  - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the RabbitMQ messages.
 ## Mailgun Settings for sending emails
   - MAILGUN_DOMAIN=  # Set this to your Mailgun Domain
   - MAILGUN_PASSWORD=   # Set this to your Password for Mailgun
@@ -73,17 +63,32 @@ environment:
   - MAILGUN_USERNAME= # Set this to your Mailgun username
 ```
 
-We recommend using Mailgun by Rackspace as your mail server. They can scale based on load without issues, and removed a complex piece from the infrastructure. Mailgun can easily be replaced with a SMTP service if needed.
+Above variables are enough for running the site. For an automated deployment triggered by a web hook call from a CI server, these variables are needed as well:
+
+```
+## Git Repo Settings
+  - GITREPO_URL= # Set this your fork of Antidote by Symplicity or use the Main Symplicity one
+  - GITREPO_BRANCH= # Set this to the Git branch with the production build. Must contain a dist.zip file with vendor and dist folders in it
+## Rabbit MQ Settings for the Worker scripts
+  - RABBITMQ_NAME= # Set this to the name which you want webhook for Codeship to notify nodes 
+  - RABBITMQ_NODE= # Set this to the name of the RabbitMQ server.
+  - RABBITMQ_PORT=5672 # default port for RabbitMQ, change this if not using default.
+  - WEBHOOK_API_KEY= # Set a 256 bit key for the webhook URL for [arbeider](https://github.com/moos3/arbeider)
+  - WORKER_API_KEY= # Set a 256 bit key for the workers API key. Authenticates the RabbitMQ messages.
+```
+
+We recommend using Mailgun by Rackspace as your mail server. It can scale based on actual load, and removes a complex piece from the infrastructure. Mailgun can easily be replaced with a SMTP service if needed.
 
 #### Load Balancer
 
-For the load balancers you will need to obtain a SSL certificate per our recommendation. You can run it on http port 80 without SSL, but we highly advise against it. For that you will need to set the following environmental variables:
+For the load balancers you will need to obtain a SSL certificate. You can run it on http port 80 without SSL, but we advise against that. You will need to set the following environmental variables:
 
 ```
 - 'SSL_CERT=<cert here>'
 
 ```
-For the SSL certificate you will need to run `cat ssl-server.key ssl-server.cert >> cert.pem` then you will need to run `awk 1 ORS='\\n' cert.pem` 
+To create a certificate, run `cat ssl-server.key ssl-server.cert >> cert.pem` followed by `awk 1 ORS='\\n' cert.pem`
+
 Take that output and paste it in SSL_CERT= . This will setup the load balancer for SSL.
 
 Other Environmental Variables that should be set are:
@@ -100,10 +105,10 @@ environment:
   - 'TIMEOUT=connect 5000,client 50000,server 500000'
   - 'OPTION=redispatch,httplog,dontlognull,forwardfor'
 ```
-These are standard HAProxy settings. That you can read about in HAProxy's documentation. Don't change the BACKEND_PORT or the FRONTEND_PORT, when you set the SSL_CERT the HAProxy configuration script will automatically make it so that http gets redirected to https.
+These are standard HAProxy settings. See more in HAProxy's documentation. Don't change the BACKEND_PORT or the FRONTEND_PORT, when you set the SSL_CERT the HAProxy configuration script will automatically make it so that http gets redirected to https.
 
 #### Database
-The database image is going to except the following environmental variables to be set:
+The database image is going to accept the following environmental variables to be set:
 
 ```
 environment:
