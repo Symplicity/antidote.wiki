@@ -5,14 +5,15 @@ After implementation, we used Google HEART framework to evaluate our website and
 ! Signal
 ! Metrics
 |-
-| U1
-| Yes
-| Yes
-| Short-term (less than 1 month)
+| Happiness
+| For users to enjoy an easy experience finding organized and trustful medication information in one place.
+| Get positive feedbacks from user interviews and usability tests on their satisfaction of organized data.
+| 5/5 users think they enjoy how easy it is to search information in the site and how data is organized.
 |-
-| U2
-| Yes
-| No
+| Engagement
+| Provide users customized data and reviews from the community.
+| - Users create accounts   
+  - Users add reviews of medications.
 | Short-term (less than 1 month)
 |-
 | U3
