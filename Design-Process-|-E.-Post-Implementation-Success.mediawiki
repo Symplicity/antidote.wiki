@@ -1,11 +1,9 @@
 After implementation, we used Google HEART framework to evaluate our website and set possible future steps. 
 {|
-! Respondent
-! Q1
-! Q2
-! Q3
-! Q4
-! Respondent Selected?
+! HEART TOPICS
+! Goal
+! Signal
+! Metrics
 |-
 | U1
 | Yes
