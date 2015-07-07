@@ -79,3 +79,6 @@ An initial user survey was conducted amongst Symplicity employees to recruit int
 | Yes
 | 1
 |}
+
+Initial Survey Data Results Summary 
+[[https://github.com/Symplicity/antidote/blob/master/docs/attachments/Initial_Survey_Data_Summary.pdf]]
