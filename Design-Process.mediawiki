@@ -27,5 +27,5 @@ Our discussion during the decision phase generated an initial version: https://g
 ==Validate==
 We validated our approach by:
 *Engaging in user testing of the prototype (Technical Approach, Criteria 3) [[Design Process: D. Usability Testing for Prototype]]
-*Continuing feedback at after development (Technical Approach, Criteria 3) [[Design Process: D. Usability Testing for Website]] and [[Design Process: D. Usability Testing Website: Insights]]
+*Continuing feedback at after development (Technical Approach, Criteria 3) [[Design Process: D. Usability Testing for Website]] and [[Design Process: D. Usability Testing for Website: Insights]]
 
