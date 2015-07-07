@@ -35,12 +35,13 @@ It utilizes the `OpenFDA`, `RXNorm` and `RXClass` services found in `app\Service
 >  * Currently the count information from the adverse events APIs is not used but an improvement should be added to use this information to sort the side effects and indications list for the drug by importance (currently they are sorted alphabetically). 
 
 ### Debug:
-  * to use the script to get information but not update the database use the --debug option.
-  * Example 
+to use the script to get information but not update the database use the --debug option.
+
+Example:
 
 `php artisan import:drugs --names="advil,excedrin pm" --debug --verbose`
 
-  * Calls executed to the APIs
+Calls executed to the APIs:
 
 `[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/approximateTerm.json?term=advil&maxEntries=1`
 `[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/rxcui/153010/properties.json`
@@ -54,7 +55,7 @@ It utilizes the `OpenFDA`, `RXNorm` and `RXClass` services found in `app\Service
 `[OpenFDA]: https://api.fda.gov/drug/event.json?search=patient.drug.openfda.rxcui:153008+206878+731531+731533+731535+731536+731529+204442+310965+197803+198405+310963+310964+314047)&count=patient.reaction.reactionmeddrapt.exact`
 `[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/rxcui/5640/related.json?tty=BN+BPCK+MIN`
 
-* Output
+Output:
 
 `==============================================================================`  
 `Importing rxcui: [153010] as drug: [51] label: [Advil (Ibuprofen)]`  
