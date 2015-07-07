@@ -1,6 +1,6 @@
 ###Support
 
-Bugs can be entered via [https://github.com/Symplicity/antidote/issues](Github Issues).  Community-based support is available on the [https://www.facebook.com/pages/Antidote/496420223855079](Antidote page on Facebook). 
+Bugs can be entered via [Github Issues](https://github.com/Symplicity/antidote/issues).  Community-based support is available on the [Antidote page on Facebook](https://www.facebook.com/pages/Antidote/496420223855079). 
 
 ### Using Antidote
 
