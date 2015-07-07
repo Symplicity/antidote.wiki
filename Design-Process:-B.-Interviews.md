@@ -3,7 +3,7 @@ The survey results were utilized to identify individuals who were appropriate fo
 *Should include: both male and female, both multiple medications and single medication, both short-term and long-term.  
 This section summarizes the interview process.  
 
-An interview script was created and nine individuals were selected who have taken medications within 5 years. Interviewees needed to include both male and female, both multiple medications and single medication, both short-term and long-term. The notes from these interviews are linked below with the U## referring to the individual indicated in the survey list (link).
+An [interview script](https://github.com/Symplicity/antidote/blob/master/docs/attachments/Interview_Script.pdf) was created and nine individuals were selected who have taken medications within 5 years. Interviewees needed to include both male and female, both multiple medications and single medication, both short-term and long-term. The notes from these interviews are linked below with the U## referring to the individual indicated in the survey list (link).
 
 * [Interview Notes U01](https://github.com/Symplicity/antidote/blob/master/docs/attachments/U01.pdf)
 * [Interview Notes U02](https://github.com/Symplicity/antidote/blob/master/docs/attachments/U02.pdf)
