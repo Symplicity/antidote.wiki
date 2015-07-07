@@ -13,19 +13,19 @@ the command has several options that allow it to be used for debugging purposes.
 `  --debug - do not save in the db, only print in console`  
 `  --verbose - show the calls to the APIs`  
 
-It utilizes the `OpenFDA`, `RXNorm` and `RXClass` services found in `app\Services` that make the actual API calls. To relate the data rxcuis assigned in the RXNorm database are used ([more in RXNorm Technical Documentation](http://www.nlm.nih.gov/research/umls/rxnorm/docs/index.html)). The normalized drug form rxcuis are linked to the openfda.rxcui field in the OpenFDA data through a process of harmonization ([more on the openfda field in the openFDA API](https://open.fda.gov/api/reference/#openfda-fields)).
+It utilizes the `OpenFDA`, `RXNorm` and `RXClass` services found in `app\Services` to make the actual API calls. The data between openfda and rxnorm is related through rxcuis (rxnorm concept unique identifiers)  ([more in RXNorm Technical Documentation](http://www.nlm.nih.gov/research/umls/rxnorm/docs/index.html)). The semantically normalized drug form rxcuis are linked to the openfda.rxcui field in the OpenFDA data through a process of harmonization ([more on the openfda field](https://open.fda.gov/api/reference/#openfda-fields)).
 
  The logic is the following
-  * get a list of brand rxcuis `ImportDrugs::getBrands` (either from the command line options or by calling RXNorm api)
-  * for each brand get all related properties in the RXNorm database (Label, Drug Forms, Normalized Drugs, Ingredient list etc - TTY) `RXNorm::getConceptProperties` and `RXNorm::getConceptRelations`
+  * get a list of brand rxcuis (brand drugs TTY:BN and brand packs TTY:BPCK) (either from the command line options or by calling RXNorm api) `ImportDrugs::getBrands`
+  * for each brand get all related properties [TTYs] in the RXNorm database: Label, Drug Forms, Normalized Drugs, Ingredient list etc) `RXNorm::getConceptProperties` and `RXNorm::getConceptRelations`
   * use the related semantic brand rxcuis to find a label in the Openfda labels api and get the description form it `OpenFDA::getLabel`
      - the first available label that has an openfda.brand_name that matches the brand name form RXNorm
      - if such a label is not found find one that has a matching openfda.generic_name or openfda.substance_name
-     - go through all associated Label records to find if the drug has an OTC (Over The Counter) or Prescription or both prescribable types
-  * use both brand and generic semantic drug rxcuis to find recall information from the Openfda Enforcement API `OpenFDA::getRecalls`
-  * use both brand and generic standardized drug rxcuis to find indications `OpenFDA::getIndications` and side effects `OpenFDA::getSideEffects` from the Openfda Adverse Events API.
+     - go through all associated Label records to find if the drug has an OTC (Over The Counter) or Prescription type (or both) (openfda.product_type field)
+  * use both brand and generic semantic drug rxcuis to find recall information from the Openfda Enforcement records `OpenFDA::getRecalls`
+  * use both brand and generic semantic drug rxcuis to find indications `OpenFDA::getIndications` and side effects `OpenFDA::getSideEffects` from the Openfda Adverse Events records.
     - indications are retrieved from counts in the patient.drug.drugindication field
     - side effects are retrieved from counts of the patient.reaction.reactionmeddrapt field
-  * get related brand rxcuis (based on ingredient list) from rxnorm `RXNorm::getRelatedConcepts`. If there are not enough concepts that are returned (currently set to 5) find related concepts based on ATC categories from rxclass `RXClass::getRelatedConcepts`. This information is used for the alternatives page.
+  * get related brand rxcuis (based on ingredient list) from rxnorm `RXNorm::getRelatedConcepts`. If there are not enough concepts that are related (currently 5) find related concepts based on ATC categories from rxclass `RXClass::getRelatedConcepts`. This information is used for the alternatives page.
 
 Currently the count information from the adverse events APIs is not used but an improvement that should happen is to use is to use this information to sort the side effects and indications list for the drug (currently they are sorted alphabetically).
