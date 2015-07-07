@@ -4,6 +4,9 @@ This page documents the design process utilized for the iterative development of
 In order to understand we: 
 *Engaged in individual research
 *Reviewed the information provided by OpenFDA
+*Brainstormed as a team to determine initial direction and to determine survey questions:
+[[https://github.com/Symplicity/antidote/blob/master/docs/attachments/brainstorm2.jpg]]
+[[https://github.com/Symplicity/antidote/blob/master/docs/attachments/brainstorm1.jpg]]
 *Conducted a user survey, created by the Content Writer (Technical Approach, Criteria 3 & 4)
 *Interviewed survey respondents to dig deeper (Technical Approach, Criteria 3 & 4)
 *Reviewed interview results for user needs
