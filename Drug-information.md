@@ -15,7 +15,7 @@ the command has several options that allow it to be used for debugging purposes.
 
 It utilizes the `OpenFDA`, `RXNorm` and `RXClass` services found in `app\Services` to make the actual API calls. The data between openfda and rxnorm is related through rxcuis (rxnorm concept unique identifiers)  ([more in RXNorm Technical Documentation](http://www.nlm.nih.gov/research/umls/rxnorm/docs/index.html)). The semantically normalized drug form rxcuis are linked to the openfda.rxcui field in the OpenFDA data through a process of harmonization ([more on the openfda field](https://open.fda.gov/api/reference/#openfda-fields)).
 
- The logic is the following
+ The logic is the following:
   * get a list of brand rxcuis (brand drugs TTY:BN and brand packs TTY:BPCK) (either from the command line options or by calling RXNorm api) `ImportDrugs::getBrands`
   * for each brand get all related properties [TTYs] in the RXNorm database: Label, Drug Forms, Normalized Drugs, Ingredient list etc) `RXNorm::getConceptProperties` and `RXNorm::getConceptRelations`
   * use the related semantic brand rxcuis to find a label in the Openfda labels api and get the description form it `OpenFDA::getLabel`
@@ -28,4 +28,7 @@ It utilizes the `OpenFDA`, `RXNorm` and `RXClass` services found in `app\Service
     - side effects are retrieved from counts of the patient.reaction.reactionmeddrapt field
   * get related brand rxcuis (based on ingredient list) from rxnorm `RXNorm::getRelatedConcepts`. If there are not enough concepts that are related (currently 5) find related concepts based on ATC categories from rxclass `RXClass::getRelatedConcepts`. This information is used for the alternatives page.
 
-Currently the count information from the adverse events APIs is not used but an improvement that should happen is to use is to use this information to sort the side effects and indications list for the drug (currently they are sorted alphabetically).
+Notes: 
+  * The script will take about two hours to import all drug information due to rate limitations for querying the FDA and RXNorm data (currently 4 and 20 per second respectively). The rates can be changed by using OPENFDA_RATE_LIMIT, RXNORM_RATE_LIMIT and RXCLASS_RATE_LIMIT environment variables
+  * Make sure you sign up for an [openFDA api key](https://open.fda.gov/api/reference/#your-api-key) and add that to your environment variables in .env otherwise you might hit a [limit](https://open.fda.gov/api/reference/#authentication) on the per day requests
+  * Currently the count information from the adverse events APIs is not used but an improvement should be added to use this information to sort the side effects and indications list for the drug by importance (currently they are sorted alphabetically). 
