@@ -1,13 +1,13 @@
 ### Monitoring Methodology
 
-The monitoring methodology for this project is based on the collection of metrics from all layers of the serving infrastructure, with the use of modern open-source technologies which allow us to quickly analyze and correlate these metrics for data driven decision making.
+The monitoring methodology for this project is based on the collection of metrics from all layers of the serving infrastructure, with the use of modern open source technologies which allow us to quickly analyze and correlate these metrics for data driven decision making.
 
 #### Core Technologies Used
 
-[Prometheus](https://github.com/prometheus/prometheus) - An open-source service monitoring system and time series database which provides central metric gathering, statistical analytics, data visualization, health dashboards, and alerting, with out of box support for various open-source exporters that run on hosts and containers and provide metrics gathered by central server.  Deployed in docker containers and scalable.
+[Prometheus](https://github.com/prometheus/prometheus) - An open source service monitoring system and time series database which provides central metric gathering, statistical analytics, data visualization, health dashboards, and alerting, with out of box support for various open source exporters that run on hosts and containers and provide metrics gathered by central server.  Deployed in docker containers and scalable.
 
 ELK Stack - [ElasticSearch](https://github.com/elastic/elasticsearch), [LogStash](https://github.com/elastic/logstash), [Kibana](https://github.com/elastic/kibana)
- (open-source, self-hostable with as-a-service available as well) - Logs of all types are shipped using open protocols to ELK which provides detailed analytics, searching, and correlations.  Deployed in docker containers and scalable.
+ (open source, self-hostable with as-a-service available as well) - Logs of all types are shipped using open protocols to ELK which provides detailed analytics, searching, and correlations.  Deployed in docker containers and scalable.
 
 #### Monitor Types
 
