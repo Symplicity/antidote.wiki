@@ -9,7 +9,7 @@ Here's a pretty slide version:
 
 And here were our sketches:
 * [Sketch 1](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch1.pdf)
-* [Sketch 2](https://github.com/Symplicity/antidote/wiki/Iterations#V20)
+* Sketch 2
 * [Sketch 3](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch3.pdf)
 * Sketch 4
 ![Sketch 4](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch4.png)
