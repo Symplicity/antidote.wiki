@@ -18,7 +18,7 @@ All prototypes are created in Axure, including main pages and interactions in th
 *user interview insights
 
 '''Link:''' 
-http://qshen.web.dev.symplicity.com/fda/v1/
+https://github.com/Symplicity/antidote/blob/master/docs/attachments/wire1.pdf
 
 ====V2.0====
 
@@ -34,7 +34,7 @@ deleted sign up/sign in and personal medication tracking due to privacy and secu
 *group discussion about scope and target user cases.
 
 '''Link to it:''' 
-http://qshen.web.dev.symplicity.com/fda/v2/
+https://github.com/Symplicity/antidote/blob/master/docs/attachments/wire2.pdf
 
 ====V3.0====
 
@@ -52,7 +52,7 @@ put functionality introduction sections in a line so that users don't need to sc
 *user tests insights on version 2.0
 
 '''Link to it:''' 
-http://qshen.web.dev.symplicity.com/fda/v3/
+https://github.com/Symplicity/antidote/blob/master/docs/attachments/wire3.pdf
 
 ====V4.0====
 
@@ -66,7 +66,7 @@ http://qshen.web.dev.symplicity.com/fda/v3/
 *user tests insights on version 2.0
 
 '''Link to it:''' 
-http://qshen.web.dev.symplicity.com/fda/v4/
+https://github.com/Symplicity/antidote/blob/master/docs/attachments/wire4.pdf
 
 ====V5.0====
 
@@ -79,7 +79,7 @@ http://qshen.web.dev.symplicity.com/fda/v4/
 *group reviews
 
 '''Link to it:''' 
-http://qshen.web.dev.symplicity.com/fda/v5/
+https://github.com/Symplicity/antidote/blob/master/docs/attachments/wire5.pdf
 
 ====V6.0====
 
@@ -94,7 +94,7 @@ http://qshen.web.dev.symplicity.com/fda/v5/
 *group reviews
 
 '''Link to it:''' 
-http://qshen.web.dev.symplicity.com/fda/v6/
+https://github.com/Symplicity/antidote/blob/master/docs/attachments/wire6.pdf
 
 ====V7.0====
 
@@ -106,11 +106,10 @@ http://qshen.web.dev.symplicity.com/fda/v6/
 *group reviews
 
 '''Link to it:''' 
-*http://qshen.web.dev.symplicity.com/fda/v7/
+https://github.com/Symplicity/antidote/blob/master/docs/attachments/wire7.pdf
 
 ===Mobile prototype===
 *Mobile prototype is created based on web prototype and revised accordingly. The main purpose of mobile prototype is to provide responsive reference.
-*The link to it: http://qshen.web.dev.symplicity.com/fda_mobile/
 
 ===Mock Iterations===
 While development began immediately based on prototypes, various iterations of mocks were created to complement and confirm development trajectory as well as achieve design cohesiveness.  A document that discusses the iterations our mocks went through is linked here.
