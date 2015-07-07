@@ -9,7 +9,8 @@ In order to understand we:
 [[https://github.com/Symplicity/antidote/blob/master/docs/attachments/brainstorm1.jpg]]
 *Conducted a user survey, created by the Content Writer (Technical Approach, Criteria 3 & 4) [[Design Process: A. Initial Survey]]
 *Interviewed survey respondents to dig deeper (Technical Approach, Criteria 3 & 4) [[Design Process: B. Interviews]]
-*Reviewed interview results for user needs
+*Reviewed interview results for user needs and identified a problem statement:
+[[https://github.com/Symplicity/antidote/blob/master/docs/attachments/18fProbStatement.jpg]]
 
 ==Diverge==
 To generate creative ideas:
