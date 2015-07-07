@@ -8,7 +8,7 @@ In order to understand we:
 [[https://github.com/Symplicity/antidote/blob/master/docs/attachments/brainstorm2.jpg]]
 [[https://github.com/Symplicity/antidote/blob/master/docs/attachments/brainstorm1.jpg]]
 *Conducted a user survey, created by the Content Writer (Technical Approach, Criteria 3 & 4)
-[[https://github.com/Symplicity/antidote/wiki/Design-Process-%7C-A.-Initial-Survey]]
+[[Design Process | A. Initial Survey]]
 *Interviewed survey respondents to dig deeper (Technical Approach, Criteria 3 & 4)
 *Reviewed interview results for user needs
 
