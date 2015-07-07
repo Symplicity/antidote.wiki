@@ -40,7 +40,6 @@ Kibana Error Host Search:
 ![](https://github.com/Symplicity/antidote/blob/master/docs/attachments/kibana_error_host_search.png)
 Kibana Host HAProxy Stats:
 ![](https://github.com/Symplicity/antidote/blob/master/docs/attachments/kibana_host_haproxy_stats.png)
-(see kibana_error_host_search.png and kibana_host_haproxy_stats.png for examples from our environment)
  - Prometheus also gives us the ability to do complex queries on the metrics stored in its time series database, such as percentile calculations (median, 95th, 98th, etc), as well as other realtime aggregate calculations to pinpoint exactly how metrics correlate
  - Realtime data stored in prometheus backend can be used to drive external client-facing metrics pages for more transparency
 
