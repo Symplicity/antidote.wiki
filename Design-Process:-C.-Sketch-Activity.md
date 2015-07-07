@@ -8,14 +8,12 @@ Here's a pretty slide version:
 [Interview Insights](https://github.com/Symplicity/antidote/blob/master/docs/attachments/Interview_Insights.pdf)
 
 And here were our sketches:
-Sketch 1
-![Sketch 1](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch1.pdf)
-[Sketch 2](https://github.com/Symplicity/antidote/wiki/Iterations#V20)
-Sketch 3
-![Sketch 3](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch3.pdf)
-Sketch 4
+* [Sketch 1](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch1.pdf)
+* [Sketch 2](https://github.com/Symplicity/antidote/wiki/Iterations#V20)
+* [Sketch 3](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch3.pdf)
+* Sketch 4
 ![Sketch 4](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch4.png)
-Sketch 5
+* Sketch 5
 ![Sketch 5a](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch5a.jpg)
 ![Sketch 5a](https://github.com/Symplicity/antidote/blob/master/docs/attachments/sketch5b.jpg)
 
