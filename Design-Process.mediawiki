@@ -7,25 +7,25 @@ In order to understand we:
 *Brainstormed as a team to determine initial direction and to determine survey questions:
 [[https://github.com/Symplicity/antidote/blob/master/docs/attachments/brainstorm2.jpg]]
 [[https://github.com/Symplicity/antidote/blob/master/docs/attachments/brainstorm1.jpg]]
-*Conducted a user survey, created by the Content Writer (Technical Approach, Criteria 3 & 4)
-[[Design Process | A. Initial Survey]]
-*Interviewed survey respondents to dig deeper (Technical Approach, Criteria 3 & 4)
+*Conducted a user survey, created by the Content Writer (Technical Approach, Criteria 3 & 4) [[Design Process: A. Initial Survey]]
+*Interviewed survey respondents to dig deeper (Technical Approach, Criteria 3 & 4) [[Design Process: B. Interviews]]
 *Reviewed interview results for user needs
 
 ==Diverge==
 To generate creative ideas:
-*We separated to create sketches of applications that would meet the user needs. (Technical Approach, Criteria 4)
-*We used our problem statement as a guideline for this work (Technical Approach, Criteria 4):
+*We separated to create sketches of applications that would meet the user needs. (Technical Approach, Criteria 4) [[Design Process: C. Sketch Activity]]
+*We used our problem statement as a guideline for this work (Technical Approach, Criteria 4) 
 
 ==Decide==
 To determine the most effective approach to meet our users needs:
-*We voted on the sketches
-*And combined our top two voted sketches into a final product
+*We voted on the sketches and chose a winner: https://github.com/Symplicity/antidote/wiki/Iterations#V10
+*And combined our top two voted sketches into a design prototype 
 
 ==Prototype==
-Our ____ (title) generated an initial version based on discussion from the decision phase
+Our discussion during the decision phase generated an initial version: https://github.com/Symplicity/antidote/wiki/Iterations#V20
 
 ==Validate==
 We validated our approach by:
-*Engaging in user testing of the prototype (Technical Approach, Criteria 3)
+*Engaging in user testing of the prototype (Technical Approach, Criteria 3) [[Design Process: Usability Testing for Prototype]]
+*Continuing feedback at after development (Technical Approach, Criteria 3) [[Design Process: Usability Testing for Website]] and [[Design Process: Usability Testing for Website: Insights]]
 
