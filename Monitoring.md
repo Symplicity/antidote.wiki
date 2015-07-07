@@ -29,7 +29,11 @@ ELK Stack - [ElasticSearch](https://github.com/elastic/elasticsearch), [LogStash
 
 ### Visualization and Analysis
 
- - [PromDash](https://github.com/prometheus/promdash) gives us realtime visualization of stats gathered by Prometheus, with customizable dashboards and ability to drill down and zoom in on specific events (see promdash_backend_node_load.png and promdash_api_response_time.png for examples from our environment)
+ - [PromDash](https://github.com/prometheus/promdash) gives us realtime visualization of stats gathered by Prometheus, with customizable dashboards and ability to drill down and zoom in on specific events 
+Examples from our environment:
+![](https://github.com/Symplicity/antidote/blob/master/docs/attachments/promdash_backend_node_load.png)
+![](https://github.com/Symplicity/antidote/blob/master/docs/attachments/promdash_api_response_time.png)
+(see promdash_backend_node_load.png and promdash_api_response_time.png for examples from our environment)
  - Kibana gives us realtime log searching and visualization of metrics gleaned from logs by LogStash, such as the number of 500 errors per minute, or the average response time over the last 5 minutes (see kibana_error_host_search.png and kibana_host_haproxy_stats.png for examples from our environment)
  - Prometheus also gives us the ability to do complex queries on the metrics stored in its time series database, such as percentile calculations (median, 95th, 98th, etc), as well as other realtime aggregate calculations to pinpoint exactly how metrics correlate
  - Realtime data stored in prometheus backend can be used to drive external client-facing metrics pages for more transparency
