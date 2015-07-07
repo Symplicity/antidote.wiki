@@ -32,4 +32,46 @@ Notes:
 >  * The script will take about two hours to import all drug information due to rate limitations for querying the FDA and RXNorm data (currently 4 and 20 per second respectively). The rates can be changed by using OPENFDA_RATE_LIMIT, RXNORM_RATE_LIMIT and RXCLASS_RATE_LIMIT environment variables
 >  * Make sure you sign up for an [openFDA api key](https://open.fda.gov/api/reference/#your-api-key) and add that to your environment variables in .env otherwise you might hit a [limit](https://open.fda.gov/api/reference/#authentication) on the per day requests
 >  * Currently the count information from the adverse events APIs is not used but an improvement should be added to use this information to sort the side effects and indications list for the drug by importance (currently they are sorted alphabetically). 
->  * to use the script to get information but not update the database use the --debug option.
+
+Debug:
+  * to use the script to get information but not update the database use the --debug option.
+  * Example 
+
+`php artisan import:drugs --names="advil,excedrin pm" --debug --verbose`
+
+  * Calls executed to the APIs
+
+`[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/approximateTerm.json?term=advil&maxEntries=1`
+`[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/rxcui/153010/properties.json`
+`[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/approximateTerm.json?term=excedrin+pm&maxEntries=1`
+`[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/rxcui/217025/properties.json`
+`[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/rxcui/153010/properties.json`
+`[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/rxcui/153010/allrelated.json`
+`[OpenFDA]: https://api.fda.gov/drug/label.json?search=openfda.rxcui(153008+206878+731531+731533+731535+731536+731529)&skip=0&limit=100`
+`[OpenFDA]: https://api.fda.gov/drug/enforcement.json?search=openfda.rxcui(153008+206878+731531+731533+731535+731536+731529+204442+310965+197803+198405+310963+310964+314047)+AND+status:Ongoing&skip=0&limit=100`
+`[OpenFDA]: https://api.fda.gov/drug/event.json?search=patient.drug.openfda.rxcui(153008+206878+731531+731533+731535+731536+731529+204442+310965+197803+198405+310963+310964+314047)&count=patient.drug.drugindication.exact`
+`[OpenFDA]: https://api.fda.gov/drug/event.json?search=patient.drug.openfda.rxcui:153008+206878+731531+731533+731535+731536+731529+204442+310965+197803+198405+310963+310964+314047)&count=patient.reaction.reactionmeddrapt.exact`
+`[RXNorm]: http://rxnav.nlm.nih.gov/REST/Prescribe/rxcui/5640/related.json?tty=BN+BPCK+MIN`
+
+* Output
+
+`==============================================================================`  
+`Importing rxcui: [153010] as drug: [51] label: [Advil (Ibuprofen)]`  
+`==============================================================================`  
+
+`  rxcui                : 153010`  
+`  label                : Advil`  
+`  generic              : Ibuprofen`  
+`  description          : temporarily relieves minor aches and pains due to: headache toothache backache menstrual cramps the common cold muscular aches minor pain of arthritis temporarily reduces fever`  
+`  id                   : 51`  
+`  effectiveness_percen : 0`  
+`  insurance_coverage_p : 0`  
+`  total_reviews        : 0`  
+`  drug_forms           : [Chewable Tablet, Oral Capsule, Oral Suspension, Oral Tablet]`  
+`  types                : [2]`  
+`  indications          : [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]`  
+`  side_effects         : [51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]`  
+`  related              : [153010, 165786, 202488, 1372755, 1542983, 215041, 217693, 217324, 219128, 220826, 284787, 578410, 637194, 643099, 702198, 854184, 579458, 643061, 850404, 895656]`  
+`  recalls              : []`  
+
+
