@@ -29,7 +29,7 @@ It utilizes the `OpenFDA`, `RXNorm` and `RXClass` services found in `app\Service
   * get related brand rxcuis (based on ingredient list) from rxnorm `RXNorm::getRelatedConcepts`. If there are not enough concepts that are related (currently 5) find related concepts based on ATC categories from rxclass `RXClass::getRelatedConcepts`. This information is used for the alternatives page.
 
 Notes: 
-  * The script will take about two hours to import all drug information due to rate limitations for querying the FDA and RXNorm data (currently 4 and 20 per second respectively). The rates can be changed by using OPENFDA_RATE_LIMIT, RXNORM_RATE_LIMIT and RXCLASS_RATE_LIMIT environment variables
-  * Make sure you sign up for an [openFDA api key](https://open.fda.gov/api/reference/#your-api-key) and add that to your environment variables in .env otherwise you might hit a [limit](https://open.fda.gov/api/reference/#authentication) on the per day requests
-  * Currently the count information from the adverse events APIs is not used but an improvement should be added to use this information to sort the side effects and indications list for the drug by importance (currently they are sorted alphabetically). 
-  * to use the script to get information but not update the database use the --debug option.
+>  * The script will take about two hours to import all drug information due to rate limitations for querying the FDA and RXNorm data (currently 4 and 20 per second respectively). The rates can be changed by using OPENFDA_RATE_LIMIT, RXNORM_RATE_LIMIT and RXCLASS_RATE_LIMIT environment variables
+>  * Make sure you sign up for an [openFDA api key](https://open.fda.gov/api/reference/#your-api-key) and add that to your environment variables in .env otherwise you might hit a [limit](https://open.fda.gov/api/reference/#authentication) on the per day requests
+>  * Currently the count information from the adverse events APIs is not used but an improvement should be added to use this information to sort the side effects and indications list for the drug by importance (currently they are sorted alphabetically). 
+>  * to use the script to get information but not update the database use the --debug option.
