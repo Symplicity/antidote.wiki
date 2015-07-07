@@ -1,3 +1,5 @@
+This article explains how to deploy in production.
+
 ### Deployment
 To deploy this project you will need Docker, docker-machine, docker-compose and docker-swarm. You can also use a service like [tutum.co](http://tutum.co) to aid in orchestration, but that is not required. Antidote can be deployed locally on a single box, or scaled out across a production cluster with docker-swarm using docker-compose or a service like Tutum, with the use of standard docker-compose-format yml specficication files.
 
